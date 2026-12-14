@@ -187,7 +187,7 @@
       associationName: "MIX MARTIAL ACADEMY",
       legalForm: "Association d\u00e9clar\u00e9e",
       siren: "903 072 395",
-      siret: "903 072 395 00010",
+      siret: "903 072 395 00028",
       rna: "W134010278",
       ape: "93.12Z - Activit\u00e9s de clubs de sports",
       legalAddress: "5 impasse des Faisans, 13180 Gignac-la-Nerthe",
