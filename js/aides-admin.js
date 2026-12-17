@@ -255,6 +255,21 @@
     return data.montant;
   }
 
+  function applyAidCategoryCorrection(decoded) {
+    // Owner-approved accounting classification. Do not edit the encrypted submission or its flags.
+    const expectedTimes = new Set([
+      Date.parse('2026-09-21T10:35:18+02:00'),
+      Date.parse('2026-09-21T10:35:18Z')
+    ]);
+    const candidates = decoded.filter(({data, meta}) => {
+      const created = Date.parse(meta.createdAt || data.submittedAt || '');
+      return expectedTimes.has(Math.floor(created / 1000) * 1000) &&
+        String(data.dispositif || '').toLowerCase().replace(/[^a-z]/g, '') === 'passsport' &&
+        /^\d{7}$/.test(String(data.code || '').trim()) && Number(data.montant) === 50;
+    });
+    if (candidates.length === 1) candidates[0].data.dispositif = 'Pass CAF Loisirs';
+  }
+
   async function loadRequests() {
     setMessage('Chargement des demandes…');
     const response = await fetch(`${DB_BASE}/${DB_PATH}.json`, { cache: 'no-store' });
@@ -282,6 +297,7 @@
       }
     }
 
+    applyAidCategoryCorrection(decoded);
     rows = decoded;
     renderTable();
     $('export-csv').disabled = rows.length === 0;
