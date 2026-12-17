@@ -246,6 +246,15 @@
     renderMetrics();
   }
 
+  function effectiveAidAmount(data, createdAt) {
+    const scheme = String(data.dispositif || '').toLowerCase().replace(/[^a-z]/g, '');
+    const submitted = Date.parse(data.submittedAt || createdAt || '');
+    // Campaign 2026: €50 per Pass'Sport. Keep the encrypted original intact.
+    if (scheme === 'passsport' && submitted >= Date.parse('2026-09-01T00:00:00+02:00') &&
+        submitted < Date.parse('2027-01-01T00:00:00+01:00')) return 50;
+    return data.montant;
+  }
+
   async function loadRequests() {
     setMessage('Chargement des demandes…');
     const response = await fetch(`${DB_BASE}/${DB_PATH}.json`, { cache: 'no-store' });
@@ -260,7 +269,7 @@
         const data = await decryptEnvelope(meta);
         decoded.push({
           id,
-          data,
+          data: { ...data, montant: effectiveAidAmount(data, meta.createdAt) },
           meta: {
             createdAt: meta.createdAt || data.submittedAt || null,
             verified: Boolean(meta.verified),
