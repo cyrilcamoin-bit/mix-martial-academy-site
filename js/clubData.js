@@ -140,8 +140,8 @@
     },
     contacts: {
       email: "mixmartialacademy@icloud.com",
-      whatsappDisplay: "communauté officielle réservée aux adhérents et parents d’adhérents",
-      whatsappUrl: "https://chat.whatsapp.com/JvWPNRXcdGnKHcMBMyZba8",
+      whatsappDisplay: "chaîne officielle du club",
+      whatsappUrl: "https://whatsapp.com/channel/0029VbA96tGAInPkLNLSWS3x",
       instagram: "https://www.instagram.com/mixmartialacademy?igsh=MTNoOGF2YmtyMWVtZw%3D%3D&utm_source=qr",
       facebook: "https://www.facebook.com/share/17r8JUsXai/?mibextid=wwXIfr",
       tiktok: "mixmartialacademy",
@@ -150,27 +150,27 @@
     },
     community: {
       card: {
-        "title": "Rejoindre la communauté WhatsApp",
-        "text": "Retrouvez les infos du club, les échanges entre adhérents et les photos des entraînements.",
+        "title": "Suivre la chaîne WhatsApp",
+        "text": "Retrouvez les changements d’horaires, les stages et les résultats des compétitions.",
         "reminder": "Le site reste la référence officielle pour toutes les informations permanentes.",
-        "button": "Rejoindre la communauté"
+        "button": "Suivre la chaîne"
       },
-      "title": "Communauté WhatsApp officielle",
-      "text": "Les adhérents et les parents d’adhérents peuvent rejoindre la communauté WhatsApp officielle de Mix Martial Academy — Le Rove.",
-      "description": "Elle permet de recevoir les informations importantes du club, d’échanger entre adhérents, de partager les photos et vidéos des entraînements et d’organiser les compétitions.",
+      "title": "Chaîne WhatsApp officielle",
+      "text": "Suivez la chaîne WhatsApp de Mix Martial Academy — Le Rove.",
+      "description": "Vous y trouverez les changements d’horaires, les stages et les résultats des compétitions.",
       "features": [
         "Infos officielles du club",
-        "Chat entre adhérents et parents",
-        "Photos et vidéos par catégories",
+        "Changements de planning",
+        "Stages et événements",
         "Organisation des compétitions"
       ],
       "role": "Le site internet reste la référence officielle pour le planning, les tarifs, les inscriptions, le matériel obligatoire, les documents médicaux, le règlement et toutes les informations permanentes.",
-      "purpose": "WhatsApp est l’unique espace d’échanges et d’informations rapides du club.",
-      "button": "💬 Rejoindre la communauté WhatsApp",
-      "restriction": "Réservé aux adhérents et parents d’adhérents de Mix Martial Academy."
+      "purpose": "Appuyez sur Suivre et activez la cloche pour recevoir les notifications.",
+      "button": "💬 Suivre la chaîne WhatsApp",
+      "restriction": "La chaîne est publique."
     },
     socialLabels: {
-      whatsapp: "Rejoindre la communauté WhatsApp",
+      whatsapp: "Suivre la chaîne WhatsApp",
       instagram: "Suivre le club sur Instagram",
       facebook: "Suivre le club sur Facebook",
       tiktok: "Suivre le club sur TikTok",
@@ -179,7 +179,7 @@
     chatbot: {
       name: "CHAT BOT Mix Martial Academy",
       welcome: "Bonjour \ud83d\udc4b Comment puis-je vous aider ?",
-      fallback: "Je n’ai pas encore cette information. Pour une réponse précise, contactez le club par email. La communauté WhatsApp est réservée aux adhérents et parents d’adhérents.",
+      fallback: "Je n’ai pas encore cette information. Pour une réponse précise, contactez le club par email.",
       materialQuestion: "Pour vous donner la bonne liste de mat\u00e9riel, pouvez-vous me pr\u00e9ciser la section concern\u00e9e : enfant 6 \u00e0 11 ans, ado 12 \u00e0 16 ans, ou adulte 17 ans et + ?",
       mixedCourses: "Oui, les cours sont mixtes. Les filles et les gar\u00e7ons s'entra\u00eenent ensemble dans les sections enfants, ados et adultes."
     },
