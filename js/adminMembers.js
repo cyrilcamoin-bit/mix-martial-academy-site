@@ -162,6 +162,7 @@
     }
   }
 
+  document.addEventListener("club:overview", () => { if (token()) loadSummary(); });
   download?.addEventListener("click", downloadExcel);
   document.querySelectorAll('[data-admin-view="adherents"]').forEach((button) => {
     button.addEventListener("click", () => {

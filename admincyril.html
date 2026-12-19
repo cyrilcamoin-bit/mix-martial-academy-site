@@ -28,11 +28,26 @@
   <link rel="stylesheet" href="css/style.css?v=20261111-order-contact-v1">
   <script src="js/adminClub-login-gate-v2.js" defer></script>
   <script src="js/adminContactImport-v1.js" defer></script>
-  <script src="js/adminMembers.js?v=20261009-single-download-v3" defer></script>
+  <script src="js/adminMembers.js?v=20261219-overview" defer></script>
   <script src="js/aides-admin.js?v=20261217-aides-classement" defer></script>
   <script src="js/adminAidesFaceId-clean-v1.js" defer></script>
   <script src="js/adminCertificates.js?v=20261006-certificate-reminders-batch-v2" defer></script>
-  <script src="js/adminPayments-20261008-v2.js" defer></script>
+  <script src="js/adminPayments-20261008-v2.js?v=20261219-overview" defer></script>
+<style>
+#club-overview[hidden],body:not(.admin-club-unlocked) #club-overview{display:none!important}
+#club-overview{margin:20px auto;color:#f9f9fb}
+#club-overview h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:6px 0}
+#club-overview .ov-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+#club-overview button{cursor:pointer;min-width:0;background:linear-gradient(125deg,#222227,#131316);text-align:left;color:inherit;padding:clamp(14px,2.4vw,25px);border:1px solid #3b3b40;border-radius:17px;font:inherit;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+#club-overview button:hover,#club-overview button:focus-visible{border-color:#ff5959}
+#club-overview button span{font-size:14px;font-weight:650;line-height:1.3}
+#club-overview strong{font-size:clamp(24px,4vw,42px);line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#club-overview small{color:#cbcbcf;font-size:13px;line-height:1.45}
+#club-overview button.needs-review{background:linear-gradient(135deg,#30171b,#161518);border-color:#83373e}
+#club-overview .needs-review strong{color:#ff8585}
+@media(max-width:540px){#club-overview .ov-grid{grid-template-columns:1fr;gap:9px}#club-overview button{gap:4px}#club-overview button strong{font-size:27px}}
+</style>
+<script defer src="js/club-overview.js?v=20261219"></script>
 </head>
 <body class="admin-aids-page admin-club-page">
   <main class="admin-club-shell">
@@ -52,6 +67,13 @@
     </nav>
 
     <section id="admin-club-dashboard" class="admin-club-view">
+<section hidden id="club-overview" aria-label="Suivi de la saison">
+<p class="eyebrow">Saison 2026 / 2027</p><h2>Tableau de bord</h2><small id="ov-time"></small>
+<div class="ov-grid"><button id="ov-adherents" data-go="adherents" type="button"><span>Adhérents ↗</span><strong>—</strong><small>Chargement…</small></button>
+<button id="ov-certificats" data-go="certificats" type="button"><span>Certificats manquants ↗</span><strong>—</strong><small>Chargement…</small></button>
+<button id="ov-paiements" data-go="paiements" type="button"><span>Échéances refusées ↗</span><strong>—</strong><small>Chargement…</small></button>
+<button id="ov-aides" data-go="aides" type="button"><span>Aides restant à rembourser ↗</span><strong>—</strong><small>Chargement…</small></button></div>
+<small>Ouvrez une rubrique pour consulter les dossiers. Avant un remboursement, vérifiez les échéances refusées.</small></section>
       <section id="admin-club-access" class="admin-club-access-card">
         <div>
           <p class="eyebrow">Accès administrateur</p>

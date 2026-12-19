@@ -461,6 +461,7 @@
     }
   }
 
+  document.addEventListener("club:overview", function () { if (adminToken()) loadPayments(false); });
   loadButton.addEventListener("click", function () { loadPayments(true); });
 
   selectAll.addEventListener("change", function () {
