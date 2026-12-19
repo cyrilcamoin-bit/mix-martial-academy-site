@@ -1,5 +1,5 @@
 (function () {
-  var validViews = ["accueil", "tarifs", "boutique", "documents-medicaux", "materiel", "regles-mma-league", "contact"];
+  var validViews = ["accueil", "tarifs", "boutique", "documents-medicaux", "materiel", "regles-mma-league", "contact", "actualites"];
   var defaultTitle = "Mix Martial Academy - Club de MMA au Rove | Enfants, Ados & Adultes";
   var defaultDescription = "Club de MMA au Rove pour enfants, ados et adultes. Cours d'essai offerts à la Salle Jennifer, proche Côte Bleue, lundi et mercredi.";
   var medicalTitle = "Documents médicaux MMA au Rove | Certificats FMMAF - Mix Martial Academy";
@@ -44,6 +44,8 @@
     });
 
     updateMetadata(view);
+    if(view==="actualites") document.title="Actualités | Mix Martial Academy — Le Rove";
+    else document.querySelectorAll("#actualites video").forEach(function(v){v.pause();});
 
     var navToggle = document.querySelector(".nav-toggle");
     var navLinks = document.getElementById("nav-links");
@@ -79,3 +81,14 @@
     setActiveView(getViewFromHash());
   });
 })();
+
+document.addEventListener("DOMContentLoaded",function(){
+  var filters=document.querySelectorAll("#actualites [data-month]");
+  filters.forEach(function(btn){btn.addEventListener("click",function(){
+    filters.forEach(function(b){b.setAttribute("aria-pressed",String(btn===b));});
+    document.querySelectorAll("#actualites [data-period]").forEach(function(card){
+      card.hidden=btn.dataset.month!=="0"&&card.dataset.period!==btn.dataset.month;
+      if(card.hidden&&card.querySelector("video")) card.querySelector("video").pause();
+    });
+  });});
+});

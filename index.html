@@ -54,7 +54,7 @@
   <link rel="stylesheet" href="css/style.css?v=20261104-helloasso-autoheight-v4">
   <script src="js/clubData.js?v=20261219-contact" defer></script>
   <script src="js/inscription.js?v=20261219-contact" defer></script>
-  <script src="js/navigation.js?v=20260920-essais-dates" defer></script>
+  <script src="js/navigation.js?v=20261219-actus" defer></script>
   <script src="js/mmaLeague.js?v=20260906-mma-league-labels" defer></script>
   <script src="js/chatbot.js?v=20261219-chaine" defer></script>
   <script src="js/analytics.js?v=20260906-whatsapp" defer></script>
@@ -95,6 +95,14 @@
     "areaServed": ["Le Rove", "C\u00f4te Bleue", "Gignac-la-Nerthe", "Ensu\u00e8s-la-Redonne", "Marseille L'Estaque", "Les Pennes-Mirabeau", "Ch\u00e2teauneuf-les-Martigues", "Vitrolles", "Marignane", "Carry-le-Rouet", "Sausset-les-Pins"]
   }
   </script>
+<style>
+@media(max-width:768px){.site-header .nav-links a:nth-child(7){grid-column:auto!important}}
+@media(min-width:769px){.site-header .nav-links{flex-wrap:wrap}}
+.news26{max-width:1020px;margin:auto;padding:20px 16px;color:#fafafa}
+.news26 h1{font:900 clamp(34px,6vw,68px)/1.04 Arial;letter-spacing:-.04em;margin:10px 0 16px}.news26 h2{font:bold 25px/1.1 Arial;margin:8px 0}.news26 p{color:#d2d2d5;margin:8px 0 14px;line-height:1.55}.news26 b{color:#ff6668;text-transform:uppercase;letter-spacing:1.4px;font-size:12px}.news26 p a{text-decoration:underline}
+.newsfilter{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.newsfilter a,.newsfilter button{font:600 14px Arial;display:inline-block;text-decoration:none;color:white;border:1px solid #414145;border-radius:26px;background:#1a1a1d;padding:11px 13px;cursor:pointer}.newsfilter a:first-child,.newsfilter button[aria-pressed=true]{background:#c51519;border-color:#df2024}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px;align-items:start}.newsgrid article{background:linear-gradient(145deg,#222226,#131315);border:1px solid #353539;border-radius:19px;overflow:hidden}.newsgrid img,.newsgrid video{width:100%;display:block;max-height:520px;object-fit:contain;background:#070707}.newsgrid article div{padding:18px}.newsgrid article[hidden]{display:none}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -112,6 +120,7 @@
         <a href="#regles-mma-league"><svg class="nav-icon nav-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8m-4-4v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></svg><span class="nav-label">R&egrave;gles MMA League</span></a>
         <a href="#materiel"><svg class="nav-icon nav-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10.5V6.8a1.5 1.5 0 0 1 3 0v2.5-4a1.5 1.5 0 0 1 3 0v3.5-3a1.5 1.5 0 0 1 3 0v4.5a1.5 1.5 0 0 1 3 0v4.2c0 3.7-2.7 6.5-6.6 6.5h-2.2C6.2 21 4 18.8 4 15.6v-3.4a2 2 0 0 1 3-1.7Z"/><path d="M6 18.2h11.9M9 11.5l-2.5-1.5"/></svg><span class="nav-label">Mat&eacute;riel</span></a>
         <a href="#boutique"><svg class="nav-icon nav-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 2h3l2.5 13.5a2 2 0 0 0 2 1.5H20"/><path d="M5 6h17l-2 9H7"/></svg><span class="nav-label">Boutique</span></a>
+        <a href="#actualites"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-label">Actualités</span></a>
         <a href="#contact"><span class="nav-icon" aria-hidden="true">✉</span><span class="nav-label">Contact &amp; Infos Club</span></a>
       </div>
     </nav>
@@ -563,6 +572,18 @@
       </div>
     </section>
 
+    <section id="actualites" data-view="actualites" class="view-panel" hidden>
+<div class="news26"><b>Saison 2026 / 2027</b><h1>Du premier cours<br>à la fin de l’année</h1><p>Septembre – décembre 2026 · Salle Jennifer, Le Rove</p>
+<p>Ces affiches retracent la saison. Pour les horaires actuels, consultez <a href="#accueil">l’accueil du club</a>.</p>
+<div class="newsfilter" aria-label="Filtrer par mois"><button type="button" aria-pressed="true" data-month="0">Tout</button><button type="button" aria-pressed="false" data-month="1">Sept.</button><button type="button" aria-pressed="false" data-month="2">Oct.</button><button type="button" aria-pressed="false" data-month="3">Nov.</button><button type="button" aria-pressed="false" data-month="4">Déc.</button></div>
+<div class="newsgrid"><article data-period="4"><video controls playsinline preload="none" poster="assets/actualites/2026/cover.jpg" src="assets/actualites/2026/clip.mp4"></video><div><b>Décembre 2026 · Vidéo • 19 s</b><h2>Dans la cage, au Rove</h2><p>Des échanges debout au travail de lutte, quelques secondes au cœur de l’entraînement avec les partenaires du club.</p></div></article>
+<article data-period="4"><a href="assets/actualites/2026/dec.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/dec.webp" alt="Entraînement régional — Décembre 2026"></a><div><b>Décembre 2026</b><h2>Entraînement régional</h2><p>Diniss et Romain à l’entraînement régional de MMA. Retour en images sur les échanges avec les partenaires et le travail en cage.</p></div></article>
+<article data-period="3"><a href="assets/actualites/2026/ten.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/ten.webp" alt="Les tenues du club — Novembre 2026"></a><div><b>Novembre 2026 · 4 nov.</b><h2>Les tenues du club</h2><p>Le mercredi 4 novembre, rendez-vous à la salle Jennifer pour le retrait des rashguards et des shorts commandés en début de saison.</p></div></article>
+<article data-period="3"><a href="assets/actualites/2026/nov.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/nov.webp" alt="Reprise en pieds-poings — Novembre 2026"></a><div><b>Novembre 2026 · 2 nov.</b><h2>Reprise en pieds-poings</h2><p>Au programme de la semaine de reprise, du travail en pieds-poings et du sparring. L’affiche rappelait à chacun de préparer ses protections.</p></div></article>
+<article data-period="2"><a href="assets/actualites/2026/oct.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/oct.webp" alt="Halloween s’invite au club — Octobre 2026"></a><div><b>Octobre 2026 · Toussaint</b><h2>Halloween s’invite au club</h2><p>Pour la Toussaint, même le site du club a changé de décor. Sur l’affiche des vacances, la date du retour était déjà donnée aux trois sections.</p></div></article>
+<article data-period="1"><a href="assets/actualites/2026/ins.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/ins.webp" alt="Les inscriptions de rentrée — Septembre 2026"></a><div><b>Septembre 2026</b><h2>Les inscriptions de rentrée</h2><p>À la rentrée, le club a rappelé aux familles comment finaliser les inscriptions en ligne et pourquoi cette démarche compte pour la licence et l’assurance.</p></div></article>
+<article data-period="1"><a href="assets/actualites/2026/sept.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/actualites/2026/sept.webp" alt="Retour sur les tatamis — Septembre 2026"></a><div><b>Septembre 2026 · 7 sept.</b><h2>Retour sur les tatamis</h2><p>Le lundi 7 septembre, les enfants, les ados puis les adultes ont retrouvé la salle Jennifer au Rove. Pour les nouveaux, la saison a commencé par trois cours d’essai offerts.</p></div></article></div>
+<div class="newsfilter"><a href="https://whatsapp.com/channel/0029VbA96tGAInPkLNLSWS3x">Suivre la chaîne</a><a href="#contact">Contacter le club</a></div></div></section>
     <section class="view-panel" id="contact" data-view="contact">
     <div class="section band social-section">
       <div class="section-head">
