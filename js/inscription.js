@@ -81,7 +81,7 @@
     var container = document.querySelector('[data-render="socials"]');
     if (!container) return;
     var links = [
-      ["whatsapp", data.contacts.whatsappUrl],
+      ["whatsapp", data.contacts.whatsappDirectUrl],
       ["instagram", data.contacts.instagram],
       ["facebook", data.contacts.facebook],
       ["tiktok", data.contacts.tiktokUrl],
@@ -94,7 +94,7 @@
       a.target = "_blank";
       a.rel = "noopener";
       a.setAttribute("aria-label", data.socialLabels[key]);
-      a.innerHTML = icon(key, key === "whatsapp" ? "WhatsApp" : data.socialLabels[key].replace("Suivre le club sur ", "").replace("Nous \u00e9crire sur ", "").replace("Rejoindre le ", ""));
+      a.innerHTML = icon(key, key === "whatsapp" ? "WhatsApp · Écrire à Cyril" : data.socialLabels[key].replace("Suivre le club sur ", "").replace("Nous \u00e9crire sur ", "").replace("Rejoindre le ", ""));
       container.appendChild(a);
     });
   }
