@@ -140,6 +140,7 @@
     },
     contacts: {
       email: "mixmartialacademy@icloud.com",
+      whatsappDirectUrl: "https://wa.me/33614306682",
       whatsappDisplay: "chaîne officielle du club",
       whatsappUrl: "https://whatsapp.com/channel/0029VbA96tGAInPkLNLSWS3x",
       instagram: "https://www.instagram.com/mixmartialacademy?igsh=MTNoOGF2YmtyMWVtZw%3D%3D&utm_source=qr",
@@ -170,7 +171,7 @@
       "restriction": "La chaîne est publique."
     },
     socialLabels: {
-      whatsapp: "Suivre la chaîne WhatsApp",
+      whatsapp: "Écrire à Cyril sur WhatsApp",
       instagram: "Suivre le club sur Instagram",
       facebook: "Suivre le club sur Facebook",
       tiktok: "Suivre le club sur TikTok",
