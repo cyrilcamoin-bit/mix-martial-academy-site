@@ -105,7 +105,7 @@
     if (isUnpaidQuestion(text)) return "unpaid";
     if (hasAny(text, ["horaire", "horraire", "heure", "planning", "quand", "quel jour", "cours quand", "entrainement", "lundi", "mercredi", "venir", "vient"])) return "schedule";
     if (hasAny(text, ["cote bleue", "proche cote bleue", "au rove", "est ce au rove", "le rove", "gignac", "ensues", "estaque", "pennes", "chateauneuf", "vitrolles", "marignane", "carry", "sausset", "proche de", "autour du rove"])) return "localArea";
-    if (hasAny(text, ["whatsapp", "groupe", "communaute", "infos club", "annonces", "photos", "videos"])) return "community";
+    if (hasAny(text, ["whatsapp", "groupe", "communaute", "chaine", "infos club", "annonces", "photos", "videos"])) return "community";
     if (hasAny(text, ["instagram", "facebook", "tiktok", "reseaux", "reseau"])) return "social";
     if (isAddressQuestion(text)) return "address";
     if (hasAny(text, ["contact", "telephone", "whatsapp", "mail", "email", "joindre", "appeler"])) return "contact";
@@ -188,7 +188,7 @@
     if (text.includes("facebook")) return "Facebook : " + data.contacts.facebook;
     if (text.includes("tiktok")) return "TikTok : " + data.contacts.tiktokUrl;
     if (text.includes("whatsapp")) return communityAnswer(data);
-    return "R\u00e9seaux du club : Instagram " + data.contacts.instagram + " ; Facebook " + data.contacts.facebook + " ; TikTok " + data.contacts.tiktokUrl + " ; Communauté WhatsApp " + data.contacts.whatsappUrl + ".";
+    return "R\u00e9seaux du club : Instagram " + data.contacts.instagram + " ; Facebook " + data.contacts.facebook + " ; TikTok " + data.contacts.tiktokUrl + " ; Chaîne WhatsApp " + data.contacts.whatsappUrl + ".";
   }
 
   function communityAnswer(data) {
